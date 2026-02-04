@@ -6,6 +6,8 @@
     </listeners>
     <parameter name="os" value="Windows"/>
     <parameter name="browser" value="Chrome"/>
+<!--    <parameter name="browser" value="edge"/>-->
+
     <test verbose="2" name="TEST1">
 
         <classes>
